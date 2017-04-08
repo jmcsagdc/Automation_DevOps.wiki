@@ -1,0 +1,36 @@
+
+Automation for creating cluster runs as follows:
+The scripts contained in the repo https://github.com/jmcsagdc/Automation_NTI-310
+ 	1-flexible-creator.py is run on gcloud sdk installed and authorized management system
+	2-pre-install.sh is created by this script and passed into spawned instances as metadata to download REPO and kick off...
+	3-machine-helper.py which examines the tags for the instance and calls supplemental scripts to configure according to purpose
+Nagios specific:
+	install-nagios-server-centos.sh runs on the server and does 90% of the configuration
+	install-nagios-client-centos.sh runs on each client machine and does 100% of the config with the help of imported helper script(s) like helper-get-nagios.py
+	utility-add-nagios-client-configs.py runs on the server and adds the appropriate client confirguration files for remaining 10% of the server instal. This then reloads the nagios service to pick up the new configs. This script makes use of functions found in the imported helpers.py
+
+configs:
+SERVER:
+/etc/xinetd.d/nrpe
+/usr/local/nagios/etc/nagios.cfg
+/usr/local/nagios/etc/objects/contacts.cfg
+/usr/local/nagios/etc/objects/commands.cfg
+/usr/local/nagios/etc/htpasswd.users (indirectly via htpasswd)
+/usr/local/nagios/etc/servers/<client_hostname>.cfg
+...httpd config seemed to be right as installed, oddly.
+
+CLIENT:
+/etc/nagios/nrpe.cfg
+/etc/nrpe.d/op5_commands.cfg
+
+NOTABLE ISSUES:
+setenforce 0 must be run on both client and server or errors show up, services don't start, annoying stuff.
+
+ADDITIONALL RESOURCES:
+
+NAGIOS email lists:
+https://lists.sourceforge.net/lists/listinfo/nagios-announce
+To post a message to all the list members, send email to nagios-announce@lists.sourceforge.net
+
+https://lists.sourceforge.net/lists/listinfo/nagios-users
+To post a message to all the list members, send email to nagios-users@lists.sourceforge.net
