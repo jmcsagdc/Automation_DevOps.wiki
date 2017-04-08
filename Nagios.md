@@ -6,8 +6,8 @@ The scripts contained in the repo https://github.com/jmcsagdc/Automation_NTI-310
 * 2-pre-install.sh is created by this script and passed into spawned instances as metadata to download REPO and kick off...  
 * 3-machine-helper.py which examines the tags for the instance and calls supplemental scripts to configure according to purpose  
 Nagios specific:  
-	install-nagios-server-centos.sh runs on the server and does 90% of the configuration  
-	install-nagios-client-centos.sh runs on each client machine and does 100% of the config with the help of imported helper script(s) like helper-get-nagios.py  
+1. install-nagios-server-centos.sh runs on the server and does 90% of the configuration  
+2. install-nagios-client-centos.sh runs on each client machine and does 100% of the config with the help of imported helper script(s) like helper-get-nagios.py  
 	utility-add-nagios-client-configs.py runs on the server and adds the appropriate client confirguration files for remaining 10% of the server install. This then reloads the nagios service to pick up the new configs. This script makes use of functions found in the imported helpers.py  
 
 configs:  
