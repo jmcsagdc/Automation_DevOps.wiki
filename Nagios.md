@@ -1,8 +1,7 @@
 
 Automation for creating cluster runs as follows:
 
-The scripts contained in the repo https://github.com/jmcsagdc/Automation_NTI-310
-
+The scripts contained in the repo https://github.com/jmcsagdc/Automation_NTI-310  
  	1-flexible-creator.py is run on gcloud sdk installed and authorized management system
 
 	2-pre-install.sh is created by this script and passed into spawned instances as metadata to download REPO and kick off...
