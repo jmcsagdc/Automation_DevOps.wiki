@@ -2,9 +2,9 @@
 Automation for creating cluster runs as follows:
 
 The scripts contained in the repo https://github.com/jmcsagdc/Automation_NTI-310  
- 	1-flexible-creator.py is run on gcloud sdk installed and authorized management system  
-	2-pre-install.sh is created by this script and passed into spawned instances as metadata to download REPO and kick off...  
-	3-machine-helper.py which examines the tags for the instance and calls supplemental scripts to configure according to purpose  
+* 1-flexible-creator.py is run on gcloud sdk installed and authorized management system  
+* 2-pre-install.sh is created by this script and passed into spawned instances as metadata to download REPO and kick off...  
+* 3-machine-helper.py which examines the tags for the instance and calls supplemental scripts to configure according to purpose  
 Nagios specific:  
 	install-nagios-server-centos.sh runs on the server and does 90% of the configuration  
 	install-nagios-client-centos.sh runs on each client machine and does 100% of the config with the help of imported helper script(s) like helper-get-nagios.py  
