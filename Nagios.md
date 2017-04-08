@@ -1,5 +1,6 @@
+# NAGIOS  
 
-Automation for creating cluster runs as follows:
+## Automation for creating cluster runs as follows:
 
 The scripts contained in the repo https://github.com/jmcsagdc/Automation_NTI-310  
 * 1-flexible-creator.py  
@@ -18,8 +19,8 @@ Nagios specific:
   * This then reloads the nagios service to pick up the new configs.  
   * This script makes use of functions found in the imported helpers.py  
 
-configs:  
-SERVER:  
+## configs:  
+### SERVER:  
 1. /etc/xinetd.d/nrpe  
 1. /usr/local/nagios/etc/nagios.cfg  
 1. /usr/local/nagios/etc/objects/contacts.cfg  
@@ -28,14 +29,14 @@ SERVER:
 1. /usr/local/nagios/etc/servers/<client_hostname>.cfg  
 1. ...httpd config seemed to be right as installed, oddly.  
 
-CLIENT:  
+### CLIENT:  
 1. /etc/nagios/nrpe.cfg  
 1. /etc/nrpe.d/op5_commands.cfg  
 
-NOTABLE ISSUES:  
+## NOTABLE ISSUES:  
 setenforce 0 must be run on both client and server or errors show up, services don't start, annoying stuff.  
 
-ADDITIONALL RESOURCES:  
+## ADDITIONALL RESOURCES:  
 
 NAGIOS email lists:  
 https://lists.sourceforge.net/lists/listinfo/nagios-announce  
