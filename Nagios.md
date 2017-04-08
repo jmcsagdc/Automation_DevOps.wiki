@@ -4,9 +4,9 @@
 
 (This is from the scripts contained in this repo https://github.com/jmcsagdc/Automation_NTI-310)  
 * 1-flexible-creator.py  
-  * is run on gcloud sdk installed and authorized management system  
+  * is run on a gcloud sdk installed and authorized management system like a laptop or properly permissioned VM  
 * 2-pre-install.sh  
-  * is created by this script and passed into spawned instances as metadata to download REPO and kick off...  
+  * is created by above script and passed into spawned instances as metadata to download REPO and kick off...  
 * 3-machine-helper.py  
   * which examines the tags for the instance and calls supplemental scripts to configure according to purpose  
 Nagios specific:  
