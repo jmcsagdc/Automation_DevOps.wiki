@@ -1,2 +1,2 @@
-#Welcome to the Automation_NTI-310 wiki!
+#Welcome to the Automation_DevOps wiki!
 
